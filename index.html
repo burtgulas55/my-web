@@ -1,0 +1,20 @@
+<h1>🎮 Minecraft Nick Checker</h1>
+
+<input id="nick" placeholder="Zadej nick">
+<button onclick="check()">Zkontrolovat</button>
+
+<p id="out"></p>
+
+<script>
+function check(){
+  let n = document.getElementById("nick").value;
+
+  if(!n){
+    document.getElementById("out").innerText = "Zadej nick 😄";
+    return;
+  }
+
+  document.getElementById("out").innerText =
+    "Nick: " + n + " | Status: NEOVĚŘEN (demo)";
+}
+</script>
